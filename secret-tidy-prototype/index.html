@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- 내 방의 비밀 정리 프로토타입의 진입점이다. 스크립트를 라이브러리, 설정, 데이터, 모듈, 장면, 겹친 창, sketch.js 순서로 불러온다. -->
+<!-- ES 모듈과 fetch를 쓰지 않으므로 file://로 열어도, Live Server나 GitHub Pages로 열어도 똑같이 동작한다. -->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>내 방의 비밀 정리 프로토타입</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <script src="lib/p5.min.js"></script>
+  <script src="config.js"></script>
+  <script src="data/content.js"></script>
+  <script src="data/cleaning.js"></script>
+  <script src="data/layout.js"></script>
+  <script src="src/iso.js"></script>
+  <script src="src/timer.js"></script>
+  <script src="src/state.js"></script>
+  <script src="src/objects.js"></script>
+  <script src="src/gestures.js"></script>
+  <script src="src/scoring.js"></script>
+  <script src="src/ui.js"></script>
+  <script src="src/scenes/title.js"></script>
+  <script src="src/scenes/opening.js"></script>
+  <script src="src/scenes/guide.js"></script>
+  <script src="src/scenes/room.js"></script>
+  <script src="src/scenes/zone.js"></script>
+  <script src="src/scenes/ending.js"></script>
+  <script src="src/scenes/result.js"></script>
+  <script src="src/overlays/flashback.js"></script>
+  <script src="src/overlays/photoView.js"></script>
+  <script src="src/overlays/call.js"></script>
+  <script src="src/overlays/confirm.js"></script>
+  <script src="src/overlays/hiddenList.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

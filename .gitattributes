@@ -1,0 +1,2 @@
+# 셸 스크립트는 윈도에서 받아도 LF로 둔다. CRLF면 Git Bash가  때문에 멈춘다.
+*.sh text eol=lf
